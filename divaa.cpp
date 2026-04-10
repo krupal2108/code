@@ -78,7 +78,7 @@ int main() {
             }
 
             if (!found) {
-                cout << "\nStudent not found!";1
+                cout << "\nStudent not found!";
             }
             break;
         }
